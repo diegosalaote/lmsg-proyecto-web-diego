@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500">
+  <title>DSMotors - portada</title>
+  <defs>
+    <!-- fondo: cielo al atardecer -->
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1026"/>
+      <stop offset="0.6" stop-color="#2b2a5c"/>
+      <stop offset="1" stop-color="#e2633a"/>
+    </linearGradient>
+    <!-- carrocería roja con brillo -->
+    <linearGradient id="carroceria" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff4d4d"/>
+      <stop offset="1" stop-color="#a30d0d"/>
+    </linearGradient>
+    <!-- cristales -->
+    <linearGradient id="cristal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cfe8ff"/>
+      <stop offset="1" stop-color="#5b7fa6"/>
+    </linearGradient>
+    <!-- haz de los faros que se desvanece -->
+    <linearGradient id="haz" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff6c2" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fff6c2" stop-opacity="0"/>
+    </linearGradient>
+    <!-- luz del sol -->
+    <radialGradient id="sol" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd27a"/>
+      <stop offset="1" stop-color="#ffd27a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- cielo y sol -->
+  <rect width="1200" height="500" fill="url(#cielo)"/>
+  <circle cx="600" cy="420" r="260" fill="url(#sol)"/>
+
+  <!-- montañas al fondo -->
+  <path d="M0,420 L140,330 L260,390 L400,300 L560,400 L720,320 L880,395 L1020,310 L1200,400 L1200,500 L0,500 Z" fill="#1a1838" opacity="0.85"/>
+
+  <!-- carretera -->
+  <rect y="418" width="1200" height="82" fill="#202024"/>
+  <rect y="418" width="1200" height="4" fill="#3a3a40"/>
+  <g fill="#f2c94c">
+    <rect x="40" y="458" width="90" height="8" rx="3"/>
+    <rect x="220" y="458" width="90" height="8" rx="3"/>
+    <rect x="400" y="458" width="90" height="8" rx="3"/>
+    <rect x="580" y="458" width="90" height="8" rx="3"/>
+    <rect x="760" y="458" width="90" height="8" rx="3"/>
+    <rect x="940" y="458" width="90" height="8" rx="3"/>
+    <rect x="1120" y="458" width="90" height="8" rx="3"/>
+  </g>
+
+  <!-- coche -->
+  <g transform="translate(-24,0)">
+    <!-- sombra -->
+    <ellipse cx="624" cy="420" rx="270" ry="10" fill="#000" opacity="0.5"/>
+    <!-- bajos del coche -->
+    <rect x="384" y="375" width="480" height="32" rx="6" fill="#1a1a1e"/>
+    <!-- carrocería -->
+    <path d="M370,385 L370,345 Q372,322 400,316 L505,302 L565,262 Q580,252 605,252 L705,252 Q730,252 746,266 L795,302 L850,310 Q876,315 878,342 L878,385 Z" fill="url(#carroceria)"/>
+    <!-- línea lateral -->
+    <path d="M380,340 L868,340" stroke="#ffffff" stroke-opacity="0.35" stroke-width="3"/>
+    <!-- ventanas -->
+    <path d="M522,302 L572,268 L642,268 L642,302 Z" fill="url(#cristal)"/>
+    <path d="M656,302 L656,268 L712,268 Q727,268 737,278 L762,302 Z" fill="url(#cristal)"/>
+    <!-- faros -->
+    <path d="M858,322 L878,326 L878,342 L855,340 Z" fill="#fff6c2"/>
+    <rect x="370" y="326" width="14" height="14" rx="3" fill="#ffb3b3"/>
+    <!-- haz de luz -->
+    <path d="M878,330 L1100,300 L1100,380 L878,342 Z" fill="url(#haz)"/>
+    <!-- ruedas -->
+    <g>
+      <circle cx="465" cy="383" r="38" fill="#111"/>
+      <circle cx="465" cy="383" r="20" fill="#9aa0a8"/>
+      <circle cx="465" cy="383" r="7" fill="#333"/>
+      <circle cx="785" cy="383" r="38" fill="#111"/>
+      <circle cx="785" cy="383" r="20" fill="#9aa0a8"/>
+      <circle cx="785" cy="383" r="7" fill="#333"/>
+    </g>
+  </g>
+
+  <!-- texto -->
+  <text x="600" y="130" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="96" font-weight="900" fill="#ffffff" letter-spacing="4">DS<tspan fill="#ff4d4d">Motors</tspan></text>
+  <text x="600" y="185" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#ffd27a" letter-spacing="2">Tu próximo coche te está esperando</text>
+</svg>
